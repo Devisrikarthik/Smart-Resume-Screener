@@ -1,0 +1,9 @@
+Alex Johnson
+alex@example.com
+
+Machine Learning Engineer with 4 years of experience building production ML systems.
+Skills: Python, SQL, Machine Learning, FastAPI, Docker, AWS, React, communication.
+Experience:
+ML Engineer at DataWorks, 2022-2026. Built machine learning services and FastAPI APIs.
+Education: B.Tech Computer Science, State University, 2018-2022.
+Projects: Customer churn prediction platform deployed with Docker.

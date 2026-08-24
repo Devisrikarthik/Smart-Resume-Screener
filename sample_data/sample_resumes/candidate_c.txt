@@ -1,0 +1,9 @@
+Michael Lee
+michael@example.com
+
+Junior Web Designer.
+Skills: HTML, CSS, JavaScript, Photoshop.
+Experience:
+Web Designer at Creative Studio, 2025-2026.
+Education: BA Design, Arts University, 2021-2025.
+Projects: Portfolio websites and visual branding projects.

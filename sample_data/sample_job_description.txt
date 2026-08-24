@@ -1,0 +1,18 @@
+Machine Learning Engineer
+
+We are looking for a Machine Learning Engineer with strong Python and SQL skills.
+Requirements:
+- Python
+- Machine Learning
+- SQL
+- FastAPI or backend API development
+- Experience building data or ML projects
+- Good communication skills
+- Docker is a plus
+- Bachelor's degree in Computer Science, AI, ML or related field
+
+Responsibilities:
+- Build and deploy machine learning solutions.
+- Develop APIs for model-serving workflows.
+- Work with data pipelines and SQL databases.
+- Collaborate with engineering and product teams.

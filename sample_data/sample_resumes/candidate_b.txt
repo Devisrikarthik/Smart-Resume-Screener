@@ -1,0 +1,9 @@
+Priya Sharma
+priya@example.com
+
+Software Developer with 2 years of experience.
+Skills: Python, SQL, React, Java, communication.
+Experience:
+Software Developer at WebLabs, 2024-2026. Built web applications and backend services.
+Education: B.Tech Information Technology, City University, 2020-2024.
+Projects: Recommendation system prototype using Python.
